@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FlightManagement.Api/FlightManagement.Api.csproj" />
+  <Project Path="FlightManagement.AppHost/FlightManagement.AppHost.csproj" />
+</Solution>
